@@ -174,7 +174,7 @@ Aspiring to become a Machine Learning Engineer and build impactful AI-driven pro
 <p align="center">
   <a href="https://github.com/srushreddyseelam2452-droid"><img src="https://img.shields.io/badge/GitHub-0078D4?style=for-the-badge&logo=github&logoColor=white" /></a>
   <a href="mailto:srushreddyseelam2452@gmail.com"><img src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-0078D4?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/srush-reddy-seelam-9566a737b/"><img src="https://img.shields.io/badge/LinkedIn-0078D4?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfolio-0078D4?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 </p>
 

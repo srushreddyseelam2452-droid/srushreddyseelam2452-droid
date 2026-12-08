@@ -40,9 +40,8 @@ Currently strengthening my foundations in Machine Learning, Python, Data Structu
 
 ## 🔗 Let's Connect
 
-\<p align="left">   \<a href="[https://github.com/srushreddyseelam2452-droid](https://github.com/srushreddyseelam2452-droid)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.codechef.com/users/srushreddy54](https://www.codechef.com/users/srushreddy54)">     \<img src="[https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white](https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge\&logo=codechef\&logoColor=white)" />   \</a> \</p>
-
-💬 Always interested in connecting with developers, exploring innovative ideas, and collaborating on meaningful technology projects.
+\<p align="left">   \<a href="[https://github.com/srushreddyseelam2452-droid](https://github.com/srushreddyseelam2452-droid)">  
+ Always interested in connecting with developers, exploring innovative ideas, and collaborating on meaningful technology projects.
 
 ---
 

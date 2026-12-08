@@ -2,7 +2,7 @@
 
 ### AI/ML Enthusiast | Aspiring Machine Learning Engineer | Software Developer
 
-I’m a Computer Science undergraduate passionate about building intelligent systems that solve real-world problems. I enjoy exploring the intersection of **Artificial Intelligence, Machine Learning, and Software Engineering** — turning ideas into practical solutions through experimentation, problem-solving, and continuous learning.
+I’m a Computer Science undergraduate passionate about building intelligent systems that solve real-world problems. I enjoy exploring the intersection of **Artificial Intelligence, Machine Learning, and Software Engineering**  turning ideas into practical solutions through experimentation, problem-solving, and continuous learning.
 
 I believe technology is most powerful when intelligence meets execution. My focus is on understanding how systems work, building meaningful projects, and developing the engineering skills needed to create reliable, impactful products.
 

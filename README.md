@@ -1,9 +1,27 @@
+<!-- ================= HEADER BANNER ================= -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20&height=230&section=header&text=Srush%20Reddy%20Seelam&fontSize=48&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Aspiring%20Machine%20Learning%20Engineer&descSize=18&descAlignY=56" width="100%" />
+</p>
+
+<p align="center">
+  <a href="https://readme-typing-svg.demolab.com">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=00D4FF&center=true&vCenter=true&width=650&lines=AI+%2F+ML+Enthusiast;Software+Developer;National+Hackathon+Champion+%F0%9F%8F%86;Building+intelligent+systems+that+matter" alt="Typing SVG" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/🏆_1st_Place-LaunchPadX_2026-gold?style=for-the-badge&labelColor=0d1117" />
+  <img src="https://img.shields.io/badge/CodeChef-770%2B_Solved-5B4638?style=for-the-badge&logo=codechef&logoColor=white" />
+  <img src="https://img.shields.io/badge/🔥_Streak-292_Days-ff6b35?style=for-the-badge&labelColor=0d1117" />
+</p>
+
+---
 
 # Hi, I'm Srush Reddy Seelam 👋
 
 ### Aspiring Machine Learning Engineer | AI/ML Enthusiast | Software Developer
 
-I’m a Computer Science undergraduate passionate about building intelligent systems and solving real-world problems through technology.
+I'm a Computer Science undergraduate passionate about building intelligent systems and solving real-world problems through technology.
 
 My interests lie at the intersection of **Artificial Intelligence, Machine Learning, Data Science, and Software Engineering**. I enjoy transforming ideas into practical solutions, exploring emerging technologies, and continuously improving my engineering skills.
 
@@ -120,7 +138,13 @@ A Digital Footprint Intelligence System focused on analyzing publicly available 
 
 ## 🔗 Find Me
 
-[GitHub](https://github.com/srushreddyseelam2452-droid) · [CodeChef](https://www.codechef.com/users/srushreddy54) · [Email](mailto:srushreddyseelam2452@gmail.com) · [LinkedIn](YOUR_LINKEDIN_URL) · [Portfolio](YOUR_PORTFOLIO_URL)
+<p align="center">
+  <a href="https://github.com/srushreddyseelam2452-droid"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://www.codechef.com/users/srushreddy54"><img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" /></a>
+  <a href="mailto:srushreddyseelam2452@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfolio-00D4FF?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+</p>
 
 ---
 
@@ -129,5 +153,10 @@ A Digital Footprint Intelligence System focused on analyzing publicly available 
 </p>
 
 <p align="center">
-  **Sapere Aude — Dare to Know.**
+  <b>Sapere Aude — Dare to Know.</b>
+</p>
+
+<!-- ================= FOOTER BANNER ================= -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20&height=140&section=footer" width="100%" />
 </p>

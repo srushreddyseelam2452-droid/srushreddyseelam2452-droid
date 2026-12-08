@@ -22,31 +22,6 @@ Currently strengthening my foundations in Machine Learning, Python, Data Structu
 -  Long-term goal: Become a skilled **Machine Learning Engineer** and build technology with real-world impact.
 
 --
-
-## 🛠️ Tech Stack & Tools
-
-**Languages**
-
-
-
-\
-
-
-**AI, Data & Machine Learning**
-
-
-\
-
-
-**Development & Tools**
-
-
-
-\
-
-
----
-
 ## 📜 Certifications
 
 - **Oracle Cloud Infrastructure AI Foundations Associate** — Oracle
